@@ -1,0 +1,48 @@
+{
+  "kind": "singleType",
+  "collectionName": "navigation_settings",
+  "info": {
+    "singularName": "navigation-setting",
+    "pluralName": "navigation-settings",
+    "displayName": "Navigation Settings"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "required": true
+    },
+    "primaryNavigation": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "navigation.menu-item",
+      "repeatable": true
+    },
+    "secondaryNavigation": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "navigation.menu-item",
+      "repeatable": true
+    }
+  }
+}

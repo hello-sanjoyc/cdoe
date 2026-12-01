@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1f2937;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-roboto);
+}
+
+@theme {
+  --color-navy: #0b1f3a;
+  --color-green: #138808;
+  --color-saffron: #d16e0c;
+  --color-charcoal: #1f2937;
+  --color-off-white: #f8fafc;
+  --color-saffron-tint: #fff4e6;
+  --color-green-tint: #eaf7ed;
+  --font-serif: var(--font-playfair), Georgia, Cambria, "Times New Roman", serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-roboto), Arial, Helvetica, sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-playfair), Georgia, Cambria, "Times New Roman", serif;
+}
+
+* { border-color: #e2e8f0; }
+html { scroll-behavior: smooth; scroll-padding-top: 2rem; }
+button, input { font: inherit; }
+button:not(:disabled) { cursor: pointer; }
+.site-container { width: min(100% - 2rem, 76rem); margin-inline: auto; }
+.skip-link { position: fixed; z-index: 100; left: 1rem; top: -4rem; padding: .75rem 1rem; border-radius: .5rem; background: #0b1f3a; color: white; }
+.skip-link:focus { top: 1rem; }
+.focus-ring:focus-visible, a:focus-visible, button:focus-visible { outline: 3px solid #d16e0c; outline-offset: 3px; }
+.footer-link { color: rgb(226 232 240); text-decoration: none; }
+.header-link { color: inherit; text-decoration: none; }
+.header-link:hover { color: #fff4e6; }
+.footer-link:hover { color: #ffcc99; }
+.button-primary, .button-secondary, .control-button { display: inline-flex; min-height: 2.75rem; align-items: center; justify-content: center; border-radius: .5rem; padding: .625rem 1rem; font-weight: 700; transition: .2s; }
+.button-primary { background: #0b1f3a; color: white; }
+.button-primary:hover { background: #173861; }
+.button-secondary, .control-button { border: 1px solid #cbd5e1; background: white; color: #0b1f3a; }
+.button-secondary:hover, .control-button:hover { background: #f8fafc; }
+.button-primary:disabled, .button-secondary:disabled { cursor: not-allowed; opacity: .45; }
+.form-input { min-height: 2.75rem; width: 100%; border: 1px solid #cbd5e1; border-radius: .5rem; padding: .625rem .75rem; }
+.form-input:focus { outline: 3px solid #d16e0c; outline-offset: 2px; border-color: #0b1f3a; }
+.hero-surface { background: radial-gradient(circle at 83% 10%, rgb(176 221 116 / .45), transparent 31%), linear-gradient(112deg, #0b481e 0%, #1e6e2a 46%, #86b54a 100%); }
+.hero-pattern { background-image: linear-gradient(rgb(255 255 255 / .15) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / .15) 1px, transparent 1px); background-size: 34px 34px; mask-image: linear-gradient(to right, black, transparent 75%); }
+.hero-building { -webkit-mask-image: linear-gradient(to right, transparent 0%, rgb(0 0 0 / .2) 30%, #000 72%); mask-image: linear-gradient(to right, transparent 0%, rgb(0 0 0 / .2) 30%, #000 72%); }
+.motion-reveal { opacity: 0; transform: translateY(1.5rem); transition: opacity 650ms ease, transform 650ms cubic-bezier(.22, .61, .36, 1); }
+.motion-reveal.is-visible { opacity: 1; transform: translateY(0); }
+.motion-hero { animation: hero-enter 800ms cubic-bezier(.22, .61, .36, 1) both; }
+.motion-card { transition: transform 220ms ease, box-shadow 220ms ease, background-color 220ms ease; }
+.motion-card:hover { transform: translateY(-.35rem); box-shadow: 0 16px 30px rgb(15 23 42 / .12); }
+.document-card-link { color: #0b1f3a; text-decoration-color: #cbd5e1; }
+.document-card-link:hover, .motion-card:hover .document-card-link { color: #138808; text-decoration-color: #138808; }
+.notice-summary-link__title { color: #0b1f3a; transition: color 180ms ease, text-decoration-color 180ms ease; }
+.notice-summary-link:hover .notice-summary-link__title { color: #138808; text-decoration-color: #138808; }
+.programme-summary-card__title { color: #0b1f3a; transition: color 180ms ease, text-decoration-color 180ms ease; }
+.motion-card:hover .programme-summary-card__title { color: #138808; text-decoration-color: #138808; }
+.programme-summary-card__download { transition: color 180ms ease, transform 180ms ease; }
+.programme-summary-card__download:hover { color: #0d6f05; transform: translateX(-.2rem); }
+.motion-cta { transition: transform 200ms ease, box-shadow 200ms ease, background-color 200ms ease; }
+.motion-cta:hover { transform: translateY(-.2rem) scale(1.01); box-shadow: 0 16px 28px rgb(0 0 0 / .2); }
+.quick-link-card { position: relative; overflow: hidden; transition: color 220ms ease, background-color 220ms ease, box-shadow 220ms ease, transform 220ms ease; }
+.quick-link-card::after { position: absolute; inset: 0; z-index: -1; content: ""; background: linear-gradient(135deg, rgb(19 136 8 / .09), transparent 65%); opacity: 0; transition: opacity 220ms ease; }
+.quick-link-card:hover { transform: translateY(-.25rem); background-color: #f8fafc; box-shadow: 0 12px 24px rgb(15 23 42 / .1); }
+.quick-link-card:hover::after { opacity: 1; }
+.quick-link-icon { transition: transform 220ms ease, color 220ms ease; }
+.quick-link-card:hover .quick-link-icon { transform: translateY(-.15rem) scale(1.12); color: #0d6f05; }
+@keyframes hero-enter { from { opacity: 0; transform: translateY(1rem); } to { opacity: 1; transform: translateY(0); } }
+.maintenance-page { width: 100vw; height: 100vh; overflow: hidden; background: #000; }
+.maintenance-page__image { display: block; width: 100%; height: 100%; object-fit: cover; }
+@keyframes info-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.info-marquee { animation: info-scroll 28s linear infinite; }
+.info-marquee:hover { animation-play-state: paused; }
+html[data-high-contrast="true"] body, html[data-high-contrast="true"] main, html[data-high-contrast="true"] header, html[data-high-contrast="true"] section, html[data-high-contrast="true"] article { background: #000 !important; color: #fff !important; }
+html[data-high-contrast="true"] p, html[data-high-contrast="true"] h1, html[data-high-contrast="true"] h2, html[data-high-contrast="true"] h3, html[data-high-contrast="true"] span { color: inherit !important; }
+html[data-grayscale="true"] { filter: grayscale(1); }
+html[data-underline-links="true"] a { text-decoration: underline !important; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } .motion-reveal { opacity: 1; transform: none; } .info-marquee { animation: none; white-space: normal; width: auto; } }

@@ -1,0 +1,50 @@
+{
+  "collectionName": "components_settings_configurations",
+  "info": {
+    "displayName": "Website Configuration",
+    "description": "Display-only public website flags and defaults."
+  },
+  "options": {},
+  "attributes": {
+    "maintenanceMode": {
+      "type": "boolean",
+      "required": true,
+      "default": false
+    },
+    "maintenanceMessage": {
+      "type": "text"
+    },
+    "showAnnouncementBar": {
+      "type": "boolean",
+      "required": true,
+      "default": false
+    },
+    "announcementText": {
+      "type": "string"
+    },
+    "announcementUrl": {
+      "type": "string"
+    },
+    "defaultLanguage": {
+      "type": "enumeration",
+      "required": true,
+      "default": "en",
+      "enum": [
+        "en",
+        "bn"
+      ]
+    },
+    "supportedLanguages": {
+      "type": "json"
+    },
+    "footerCopyright": {
+      "type": "string",
+      "default": "© CDOE, The University of Burdwan"
+    },
+    "showVisitorCounter": {
+      "type": "boolean",
+      "required": true,
+      "default": false
+    }
+  }
+}

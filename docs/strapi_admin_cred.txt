@@ -1,0 +1,3 @@
+http://localhost:1337/admin
+sany.chowdhury@gmail.com
+Abcd@1234

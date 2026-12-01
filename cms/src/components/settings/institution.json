@@ -1,0 +1,47 @@
+{
+  "collectionName": "components_settings_institutions",
+  "info": {
+    "displayName": "Institution Information",
+    "description": "Core public institution identity for the website."
+  },
+  "options": {},
+  "attributes": {
+    "fullName": {
+      "type": "string",
+      "required": true,
+      "default": "Centre for Distance & Online Education"
+    },
+    "shortName": {
+      "type": "string",
+      "required": true,
+      "default": "CDOE"
+    },
+    "universityName": {
+      "type": "string",
+      "required": true,
+      "default": "The University of Burdwan"
+    },
+    "universityShortName": {
+      "type": "string",
+      "default": "BU"
+    },
+    "universityWebsite": {
+      "type": "string",
+      "default": "https://www.buruniv.ac.in"
+    },
+    "websiteUrl": {
+      "type": "string",
+      "required": true,
+      "default": "https://cdoe.buruniv.ac.in"
+    },
+    "establishedYear": {
+      "type": "integer"
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "recognitionText": {
+      "type": "text"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_settings_contacts",
+  "info": {
+    "displayName": "Contact Information",
+    "description": "Public contact channels for student and general support."
+  },
+  "options": {},
+  "attributes": {
+    "studentHelpEmail": {
+      "type": "email",
+      "required": true
+    },
+    "studentHelpPhone": {
+      "type": "string",
+      "required": true
+    },
+    "generalEmail": {
+      "type": "email"
+    },
+    "admissionEmail": {
+      "type": "email"
+    },
+    "technicalSupportEmail": {
+      "type": "email"
+    },
+    "officePhone": {
+      "type": "string"
+    },
+    "officeHours": {
+      "type": "string"
+    },
+    "whatsappNumber": {
+      "type": "string"
+    },
+    "grievanceEmail": {
+      "type": "email"
+    }
+  }
+}

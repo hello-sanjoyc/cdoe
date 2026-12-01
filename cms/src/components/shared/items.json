@@ -1,0 +1,54 @@
+{
+  "collectionName": "components_shared_items",
+  "info": {
+    "displayName": "quickLink"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "icon": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "book-open",
+        "megaphone",
+        "mail",
+        "graduation-cap",
+        "file-text",
+        "phone",
+        "external-link",
+        "link"
+      ]
+    },
+    "url": {
+      "type": "string",
+      "required": true
+    },
+    "linkType": {
+      "type": "enumeration",
+      "enum": [
+        "internal",
+        "external"
+      ]
+    },
+    "openInNewTab": {
+      "type": "boolean",
+      "default": false
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true
+    },
+    "sortOrder": {
+      "type": "integer",
+      "default": 0
+    }
+  },
+  "config": {}
+}

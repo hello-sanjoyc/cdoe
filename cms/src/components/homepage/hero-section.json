@@ -1,0 +1,69 @@
+{
+  "collectionName": "components_homepage_hero_sections",
+  "info": {
+    "displayName": "Hero Section"
+  },
+  "options": {},
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "headingLine1": {
+      "type": "string"
+    },
+    "headingLine2": {
+      "type": "string"
+    },
+    "headingLine3": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "mobileBackgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "backgroundAlt": {
+      "type": "string"
+    },
+    "overlayEnabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "overlayOpacity": {
+      "type": "decimal",
+      "default": 0.75
+    },
+    "overlayColor": {
+      "type": "string",
+      "default": "#075323"
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true
+    },
+    "ctaLinks": {
+      "type": "component",
+      "component": "shared.cta-button",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

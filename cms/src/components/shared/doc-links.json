@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_doc_links",
+  "info": {
+    "displayName": "docLinks"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "newWindow": {
+      "type": "boolean",
+      "default": true
+    },
+    "order": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}

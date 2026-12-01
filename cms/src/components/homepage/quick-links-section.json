@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_homepage_quick_links_sections",
+  "info": {
+    "displayName": "Quick Links Section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true
+    },
+    "items": {
+      "type": "component",
+      "component": "shared.items",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
